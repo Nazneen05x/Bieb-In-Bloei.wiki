@@ -27,3 +27,12 @@
 <img width="450" alt="Background color & Card" src="https://github.com/user-attachments/assets/e7edb6be-5afe-4948-b9e0-0574432bb176">
 
 
+***
+
+S4 S19 Profile card 🧕🏽
+
+S4 ‐ Javascript 🫠
+
+> https://learnjavascript.online/ - https://learnprogramming.online/
+
+S4 S19 ‐ Bieb in bloei 🍃
