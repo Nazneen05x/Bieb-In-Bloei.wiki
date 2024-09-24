@@ -4,3 +4,9 @@
 ***
 
 ## 4.3 - Laat zien dat je een complex component zelf kan bedenken, ontwerpen en maken zodat het voldoet aan de principes responsive, toegankelijk, performant en opgebouwd volgens het principe van progressive enhancement.
+
+
+
+***
+
+## 5.2 - Toon aan dat je zelf gevonden materie eigen kan maken, bijvoorbeeld door nieuwe CSS technieken toe te passen in een project van de opdrachtgever.
